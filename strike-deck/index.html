@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Strike Deck — Educational Stock Options Card Game (Go + WebAssembly)</title>
+  <meta name="description" content="Learn stock options concepts and practical trading strategies through an interactive leveled card game powered by Go, WebAssembly, and Black-Scholes-Merton pricing. Educational purposes only." />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23162020'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' fill='%23FFFDF9' font-family='Georgia,serif' font-weight='700' font-size='28'%3ESD%3C/text%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div id="app">
+    <div class="boot-screen">
+      <div class="boot-card">
+        <div class="brand-mark lg">SD</div>
+        <h1>Strike Deck</h1>
+        <p>Loading Go WebAssembly options pricing engine…</p>
+        <p class="micro-disclaimer">For Educational Purposes Only — Simulated $1,000,000 paper portfolio. Not financial advice.</p>
+      </div>
+    </div>
+  </div>
+  <script src="wasm_exec.js"></script>
+  <script>
+    const go = new Go();
+    WebAssembly.instantiateStreaming(fetch("app.wasm"), go.importObject).then((result) => {
+      go.run(result.instance);
+    }).catch((err) => {
+      document.getElementById("app").innerHTML =
+        '<div class="boot-screen"><div class="boot-card"><h2>Unable to Load WebAssembly</h2><p>' +
+        String(err) + "</p></div></div>";
+    });
+  </script>
+</body>
+</html>
