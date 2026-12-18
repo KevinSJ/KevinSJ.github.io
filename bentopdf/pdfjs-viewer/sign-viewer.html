@@ -142,6 +142,7 @@
         margin: 0 auto;
       }
     </style>
+    <meta name="robots" content="noindex, follow" />
   </head>
   <body>
     <div class="toolbar">
@@ -239,6 +240,7 @@
 
       // Listen for messages from parent window
       window.addEventListener('message', async (event) => {
+        if (event.origin !== window.location.origin) return;
         console.log('Sign viewer received message:', event.data.type);
 
         if (event.data.type === 'loadPDF') {

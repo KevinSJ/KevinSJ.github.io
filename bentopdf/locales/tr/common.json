@@ -5,8 +5,12 @@
     "contact": "İletişim",
     "licensing": "Lisanslama",
     "allTools": "Tüm Araçlar",
+    "docs": "Belgeler",
     "openMainMenu": "Ana menüyü aç",
-    "language": "Dil"
+    "language": "Dil",
+    "searchLanguage": "Dil ara…",
+    "noLanguagesFound": "Dil bulunamadı",
+    "breadcrumb": "Gezinti yolu"
   },
   "donation": {
     "message": "BentoPDF'i seviyor musunuz? Ücretsiz ve açık kaynaklı kalmasına yardımcı olun!",
@@ -14,7 +18,7 @@
   },
   "hero": {
     "title": " ",
-    "pdfToolkit": "PDF Toolkit",
+    "pdfToolkit": "PDF Araç Seti",
     "builtForPrivacy": "gizlilik için tasarlandı",
     "noSignups": "Kayıt Gerekmez",
     "unlimitedUse": "Sınırsız Kullanım",
@@ -66,7 +70,46 @@
     "pdfOrImages": "PDF veya Görseller",
     "filesNeverLeave": "Dosyalarınız cihazınızı asla terk etmez.",
     "addMore": "Daha Fazla Dosya Ekle",
-    "clearAll": "Tümünü Temizle"
+    "clearAll": "Tümünü Temizle",
+    "clearFiles": "Dosyaları temizle",
+    "hints": {
+      "singlePdf": "Tek bir PDF dosyası",
+      "pdfFile": "PDF dosyası",
+      "multiplePdfs2": "Birden fazla PDF dosyası (en az 2)",
+      "bmpImages": "BMP görüntüler",
+      "oneOrMorePdfs": "Bir veya daha fazla PDF dosyası",
+      "pdfDocuments": "PDF belgeleri",
+      "oneOrMoreCsv": "Bir veya daha fazla CSV dosyası",
+      "multiplePdfsSupported": "Birden fazla PDF dosyası desteklenir",
+      "singleOrMultiplePdfs": "Tek veya birden fazla PDF dosyası desteklenir",
+      "singlePdfFile": "Tek PDF dosyası",
+      "pdfWithForms": "Form alanları olan PDF dosyası",
+      "heicImages": "HEIC/HEIF görüntüler",
+      "jpgImages": "JPG, JPEG, JP2, JPX Görüntüler",
+      "pdfsOrImages": "PDF'ler veya görüntüler",
+      "oneOrMoreOdt": "Bir veya daha fazla ODT dosyası",
+      "singlePdfOnly": "Yalnızca tek PDF dosyası",
+      "pdfFiles": "PDF dosyaları",
+      "multiplePdfs": "Birden fazla PDF dosyası",
+      "pngImages": "PNG Görüntüler",
+      "pdfFilesOneOrMore": "PDF dosyaları (bir veya daha fazla)",
+      "oneOrMoreRtf": "Bir veya daha fazla RTF dosyası",
+      "svgGraphics": "SVG Grafikler",
+      "tiffImages": "TIFF görüntüler",
+      "webpImages": "WebP Görüntüler"
+    }
+  },
+  "howItWorks": {
+    "title": "Nasıl Çalışır",
+    "step1Title": "Dosya Yükle",
+    "step1": "Dosyanızı tıklayın veya sürükleyin",
+    "step2Title": "İşle",
+    "step2": "İşlem düğmesine tıklayın",
+    "step3Title": "İndir",
+    "step3": "İşlenmiş dosyanızı anında kaydedin"
+  },
+  "relatedTools": {
+    "title": "İlgili PDF Araçları"
   },
   "loader": {
     "processing": "İşleniyor..."
@@ -93,6 +136,10 @@
     "resetToDefaults": "Varsayılanlara Sıfırla",
     "fullWidthMode": "Tam Genişlik Modu",
     "fullWidthDescription": "Ortalanmış bir konteyner yerine tüm ekran genişliğini kullan",
+    "compactMode": "Kompakt Mod",
+    "compactModeDescription": "Araçları kart yerine kompakt liste olarak göster",
+    "advancedSettings": "Gelişmiş Ayarlar",
+    "advancedSettingsDescription": "Harici işleme modüllerini yapılandır (PyMuPDF, Ghostscript, CoherentPDF)",
     "settingsAutoSaved": "Ayarlar otomatik olarak kaydedildi",
     "clickToSet": "Ayarlamak için tıklayın",
     "pressKeys": "Tuşlara basın...",
@@ -139,6 +186,7 @@
   "faq": {
     "title": "Sıkça Sorulan",
     "questions": "Sorular",
+    "sectionTitle": "Sıkça Sorulan Sorular",
     "isFree": {
       "question": "BentoPDF gerçekten ücretsiz mi?",
       "answer": "Evet, kesinlikle. BentoPDF'deki tüm araçlar %100 ücretsizdir, dosya sınırı yoktur, kayıt gerekmez ve filigran eklenmez. Herkesin ödeme duvarı olmadan basit, güçlü PDF araçlarına erişimi hak ettiğine inanıyoruz."
@@ -169,13 +217,13 @@
     },
     "analytics": {
       "question": "Beni takip etmek için çerez veya analiz kullanıyor musunuz?",
-      "answer": "Gizliliğinizi önemsiyoruz. BentoPDF kişisel bilgileri takip etmez. Sadece anonim ziyaretçi sayılarını görmek için Simple Analytics kullanıyoruz. Bu, sitemizi kaç kişinin ziyaret ettiğini görebileceğimiz, ancak kim olduğunuzu asla bilemeyeceğimiz anlamına gelir. Simple Analytics tamamen GDPR uyumludur ve gizliliğinize saygı gösterir."
+      "answer": "Hayır. BentoPDF sizi hiçbir şekilde takip etmez. Çerez, analiz aracı veya izleme betiği kullanmıyoruz; canlı web sitesi bentopdf.com'da bile. Kim olduğunuzu veya araçlarla ne yaptığınızı asla bilmeyiz."
     }
   },
   "testimonials": {
     "title": "Kullanıcılarımız",
     "users": "Ne Diyor",
-    "say": ""
+    "say": " "
   },
   "support": {
     "title": "Çalışmamı Beğendiniz mi?",
@@ -189,10 +237,16 @@
     "aboutUs": "Hakkımızda",
     "faqLink": "SSS",
     "contactUs": "İletişim",
+    "tools": "Araçlar",
+    "pdfConverter": "PDF dönüştürücü",
+    "pdfSecurity": "PDF güvenliği",
+    "mergeSplit": "PDF birleştirme ve bölme",
     "legal": "Yasal",
     "termsAndConditions": "Kullanım Koşulları",
     "privacyPolicy": "Gizlilik Politikası",
-    "followUs": "Bizi Takip Edin"
+    "followUs": "Bizi Takip Edin",
+    "privacyShort": "Gizlilik",
+    "termsShort": "Koşullar"
   },
   "merge": {
     "title": "PDF Birleştir",
@@ -223,10 +277,14 @@
     "add": "Ekle",
     "remove": "Kaldır",
     "loading": "Yükleniyor...",
+    "loadingPageCount": "Sayfalar yükleniyor...",
     "error": "Hata",
     "success": "Başarılı",
     "file": "Dosya",
-    "files": "Dosya"
+    "files": "Dosya",
+    "close": "Kapat",
+    "convert": "Dönüştür",
+    "unknownError": "Bilinmeyen hata"
   },
   "about": {
     "hero": {
@@ -236,12 +294,13 @@
     },
     "mission": {
       "title": "Misyonumuz",
+      "titleDim": " ",
       "description": "Gizliliğinize saygı duyan ve asla ödeme talep etmeyen en kapsamlı PDF araç setini sağlamak. Temel belge araçlarının her yerde, herkes için erişilebilir olması gerektiğine inanıyoruz."
     },
     "philosophy": {
       "label": "Temel Felsefemiz",
       "title": "Öncelik Her Zaman Gizlilik.",
-      "description": "Verinin bir meta olarak kabul edildiği bir çağda, farklı bir yaklaşım benimsiyoruz. Bentopdf araçları için tüm işlemler tarayıcınızda yerel olarak gerçekleşir. Bu, dosyalarınızın sunucularımıza asla dokunmadığı, belgelerinizi asla görmediğimiz ve ne yaptığınızı takip etmediğimiz anlamına gelir. Belgeleriniz tamamen ve kesinlikle özel kalır. Bu sadece bir özellik değil, temelimizdir."
+      "description": "Verinin bir meta olarak kabul edildiği bir çağda, farklı bir yaklaşım benimsiyoruz. BentoPDF araçları için tüm işlemler tarayıcınızda yerel olarak gerçekleşir. Bu, dosyalarınızın sunucularımıza asla dokunmadığı, belgelerinizi asla görmediğimiz ve ne yaptığınızı takip etmediğimiz anlamına gelir. Belgeleriniz tamamen ve kesinlikle özel kalır. Bu sadece bir özellik değil, temelimizdir."
     },
     "whyBentopdf": {
       "title": "Neden",
@@ -299,9 +358,12 @@
     "download": "İndir:",
     "downloadSelected": "Seçilenleri İndir",
     "exportPdf": "PDF Olarak Dışa Aktar",
-    "uploadPdfFiles": "PDF Dosyalarını Seçin",
-    "dragAndDrop": "PDF dosyalarını buraya sürükleyip bırakın veya seçmek için tıklayın",
+    "uploadPdfFiles": "PDF veya Görsel Dosyalarını Seçin",
+    "dragAndDrop": "PDF veya görsel dosyalarını buraya sürükleyip bırakın veya seçmek için tıklayın",
     "selectFiles": "Dosya Seç",
+    "dropToAdd": "Eklemek için PDF veya görsel dosyalarını bırakın",
+    "convertingImages": "Görseller PDF'e dönüştürülüyor...",
+    "failedToConvertImages": "Görseller PDF'e dönüştürülemedi.",
     "renderingPages": "Sayfalar oluşturuluyor...",
     "actions": {
       "duplicatePage": "Bu sayfayı çoğalt",
@@ -319,5 +381,15 @@
     "errorRendering": "Sayfa küçük resimleri oluşturulamadı",
     "error": "Hata",
     "failedToLoad": "Yüklenemedi"
+  },
+  "simpleMode": {
+    "title": "PDF Araçları",
+    "subtitle": "Başlamak için bir araç seçin"
+  },
+  "disabledTool": {
+    "title": "Araç Kullanılamıyor",
+    "heading": "Bu araç devre dışı bırakıldı",
+    "message": "Bu araç, dağıtımınızda mevcut değil. Daha fazla bilgi için yöneticinizle iletişime geçin.",
+    "backHome": "Ana Sayfaya Dön"
   }
 }

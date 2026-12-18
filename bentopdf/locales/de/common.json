@@ -5,11 +5,15 @@
     "contact": "Kontakt",
     "licensing": "Lizenzierung",
     "allTools": "Alle Werkzeuge",
+    "docs": "Docs",
     "openMainMenu": "Hauptmenü öffnen",
-    "language": "Sprache"
+    "language": "Sprache",
+    "searchLanguage": "Sprache suchen…",
+    "noLanguagesFound": "Keine Sprachen gefunden",
+    "breadcrumb": "Brotkrumennavigation"
   },
   "donation": {
-    "message": "Lieben Sie BentoPDF? Helfen Sie uns, es kostenlos und Open Source zu halten!",
+    "message": "Gefällt Ihnen BentoPDF? Helfen Sie uns, es kostenlos und Open Source zu halten!",
     "button": "Spenden"
   },
   "hero": {
@@ -22,14 +26,14 @@
     "startUsing": "Jetzt starten"
   },
   "usedBy": {
-    "title": "Verwendet von Unternehmen und Mitarbeitern bei"
+    "title": "Verwendet von Unternehmen und Mitarbeitenden bei"
   },
   "features": {
     "title": "Warum",
-    "bentoPdf": "BentoPDF wählen?",
+    "bentoPdf": "BentoPDF nutzen?",
     "noSignup": {
       "title": "Keine Anmeldung",
-      "description": "Sofort starten, keine Konten oder E-Mails erforderlich."
+      "description": "Sofort starten, keine Registrierung notwendig."
     },
     "noUploads": {
       "title": "Kein Upload",
@@ -41,11 +45,11 @@
     },
     "noLimits": {
       "title": "Keine Limits",
-      "description": "Nutzen Sie so viel Sie wollen, ohne versteckte Grenzen."
+      "description": "Nutzen Sie es so viel Sie wollen, ohne versteckte Grenzen."
     },
     "batchProcessing": {
       "title": "Stapelverarbeitung",
-      "description": "Verarbeiten Sie unbegrenzt viele PDFs auf einmal."
+      "description": "Verarbeite unbegrenzt viele PDFs auf einmal."
     },
     "lightningFast": {
       "title": "Blitzschnell",
@@ -54,22 +58,61 @@
   },
   "tools": {
     "title": "Starten Sie mit",
-    "toolsLabel": "Werkzeugen",
+    "toolsLabel": "Tools",
     "subtitle": "Klicken Sie auf ein Werkzeug, um den Datei-Uploader zu öffnen",
-    "searchPlaceholder": "Werkzeug suchen (z.B. 'teilen', 'organisieren'...)",
-    "backToTools": "Zurück zu den Werkzeugen",
+    "searchPlaceholder": "Tool suchen (z.B. 'teilen', 'organisieren'...)",
+    "backToTools": "Zurück zu den Tools",
     "firstLoadNotice": "Der erste Ladevorgang dauert einen Moment, da wir unsere Konvertierungs-Engine herunterladen. Danach erfolgt jedes Laden sofort."
   },
   "upload": {
-    "clickToSelect": "Klicken Sie, um eine Datei auszuwählen",
-    "orDragAndDrop": "oder per Drag & Drop",
+    "clickToSelect": "Klicken Sie hier, um eine Datei auszuwählen",
+    "orDragAndDrop": "oder per Drag & Drop reinziehen",
     "pdfOrImages": "PDFs oder Bilder",
     "filesNeverLeave": "Ihre Dateien verlassen nie Ihr Gerät.",
     "addMore": "Weitere Dateien hinzufügen",
-    "clearAll": "Alle löschen"
+    "clearAll": "Alle löschen",
+    "clearFiles": "Dateien löschen",
+    "hints": {
+      "singlePdf": "Eine einzelne PDF-Datei",
+      "pdfFile": "PDF-Datei",
+      "multiplePdfs2": "Mehrere PDF-Dateien (mindestens 2)",
+      "bmpImages": "BMP-Bilder",
+      "oneOrMorePdfs": "Eine oder mehrere PDF-Dateien",
+      "pdfDocuments": "PDF-Dokumente",
+      "oneOrMoreCsv": "Eine oder mehrere CSV-Dateien",
+      "multiplePdfsSupported": "Mehrere PDF-Dateien unterstützt",
+      "singleOrMultiplePdfs": "Einzelne oder mehrere PDF-Dateien unterstützt",
+      "singlePdfFile": "Einzelne PDF-Datei",
+      "pdfWithForms": "PDF-Datei mit Formularfeldern",
+      "heicImages": "HEIC/HEIF-Bilder",
+      "jpgImages": "JPG, JPEG, JP2, JPX Bilder",
+      "pdfsOrImages": "PDFs oder Bilder",
+      "oneOrMoreOdt": "Eine oder mehrere ODT-Dateien",
+      "singlePdfOnly": "Nur eine einzelne PDF-Datei",
+      "pdfFiles": "PDF-Dateien",
+      "multiplePdfs": "Mehrere PDF-Dateien",
+      "pngImages": "PNG-Bilder",
+      "pdfFilesOneOrMore": "PDF-Dateien (eine oder mehrere)",
+      "oneOrMoreRtf": "Eine oder mehrere RTF-Dateien",
+      "svgGraphics": "SVG-Grafiken",
+      "tiffImages": "TIFF-Bilder",
+      "webpImages": "WebP-Bilder"
+    }
+  },
+  "howItWorks": {
+    "title": "So funktioniert's",
+    "step1Title": "Datei hochladen",
+    "step1": "Klicken oder Datei hierher ziehen",
+    "step2Title": "Verarbeiten",
+    "step2": "Klicken Sie auf die Verarbeitungsschaltfläche",
+    "step3Title": "Herunterladen",
+    "step3": "Speichern Sie Ihre verarbeitete Datei sofort"
+  },
+  "relatedTools": {
+    "title": "Verwandte PDF-Tools"
   },
   "loader": {
-    "processing": "Verarbeitung..."
+    "processing": "Verarbeite..."
   },
   "alert": {
     "title": "Hinweis",
@@ -86,15 +129,19 @@
     "preferences": "Voreinstellungen",
     "displayPreferences": "Anzeige-Einstellungen",
     "searchShortcuts": "Tastenkürzel suchen...",
-    "shortcutsInfo": "Halten Sie Tasten gedrückt, um ein Kürzel festzulegen. Änderungen werden automatisch gespeichert.",
-    "shortcutsWarning": "⚠️ Vermeiden Sie gängige Browser-Tastenkürzel (Strg+W, Strg+T, Strg+N usw.), da diese möglicherweise nicht zuverlässig funktionieren.",
+    "shortcutsInfo": "Halten Sie die gewünschten Tasten gedrückt, um ein Kürzel festzulegen. Änderungen werden automatisch gespeichert.",
+    "shortcutsWarning": "⚠️ Vermeide gängige Browser-Tastenkürzel (Strg+W, Strg+T, Strg+N usw.), da diese möglicherweise nicht zuverlässig funktionieren.",
     "import": "Importieren",
     "export": "Exportieren",
     "resetToDefaults": "Auf Standard zurücksetzen",
-    "fullWidthMode": "Vollbreite-Modus",
-    "fullWidthDescription": "Verwenden Sie die volle Bildschirmbreite für alle Werkzeuge anstelle eines zentrierten Containers",
+    "fullWidthMode": "Volle Breite",
+    "fullWidthDescription": "Volle Bildschirmbreite für alle Werkzeuge anstelle eines zentrierten Containers verwenden",
+    "compactMode": "Kompaktmodus",
+    "compactModeDescription": "Werkzeuge als kompakte Liste statt als Karten anzeigen",
+    "advancedSettings": "Erweiterte Einstellungen",
+    "advancedSettingsDescription": "Externe Verarbeitungsmodule konfigurieren (PyMuPDF, Ghostscript, CoherentPDF)",
     "settingsAutoSaved": "Einstellungen werden automatisch gespeichert",
-    "clickToSet": "Klicken zum Festlegen",
+    "clickToSet": "Zum Festlegen klicken",
     "pressKeys": "Tasten drücken...",
     "warnings": {
       "alreadyInUse": "Tastenkombination bereits vergeben",
@@ -103,7 +150,7 @@
       "reserved": "Warnung: Reservierte Tastenkombination",
       "commonlyUsed": "wird häufig verwendet für:",
       "unreliable": "Diese Tastenkombination funktioniert möglicherweise nicht zuverlässig oder könnte mit Browser-/Systemfunktionen in Konflikt geraten.",
-      "useAnyway": "Möchten Sie sie trotzdem verwenden?",
+      "useAnyway": "Möchten Sie diese trotzdem verwenden?",
       "resetTitle": "Tastenkombinationen zurücksetzen",
       "resetMessage": "Sind Sie sicher, dass Sie alle Tastenkombinationen auf die Standardwerte zurücksetzen möchten?<br><br>Diese Aktion kann nicht rückgängig gemacht werden.",
       "importSuccessTitle": "Import erfolgreich",
@@ -113,7 +160,7 @@
     }
   },
   "warning": {
-    "title": "Warnung",
+    "title": "Achtung",
     "cancel": "Abbrechen",
     "proceed": "Fortfahren"
   },
@@ -139,13 +186,14 @@
   "faq": {
     "title": "Häufig gestellte",
     "questions": "Fragen",
+    "sectionTitle": "Häufig gestellte Fragen",
     "isFree": {
       "question": "Ist BentoPDF wirklich kostenlos?",
       "answer": "Ja, absolut. Alle Werkzeuge auf BentoPDF sind zu 100% kostenlos nutzbar, ohne Dateilimits, ohne Anmeldung und ohne Wasserzeichen. Wir glauben, dass jeder Zugang zu einfachen, leistungsstarken PDF-Werkzeugen verdient, ohne Bezahlschranke."
     },
     "areFilesSecure": {
       "question": "Sind meine Dateien sicher? Wo werden sie verarbeitet?",
-      "answer": "Ihre Dateien sind so sicher wie möglich, da sie nie Ihren Computer verlassen. Die gesamte Verarbeitung erfolgt direkt in Ihrem Webbrowser (clientseitig). Wir laden Ihre Dateien nie auf einen Server hoch, sodass Sie die vollständige Privatsphäre und Kontrolle über Ihre Dokumente behalten."
+      "answer": "Ihre Dateien sind so sicher wie möglich, da sie nie Ihren Computer verlassen. Die gesamte Verarbeitung erfolgt direkt im Webbrowser (clientseitig). Wir laden Ihre Dateien nie auf einen Server hoch, sodass Sie die volle Privatsphäre und Kontrolle über Ihre Dokumente behalten."
     },
     "platforms": {
       "question": "Funktioniert es auf Mac, Windows und Mobilgeräten?",
@@ -156,20 +204,20 @@
       "answer": "Ja. BentoPDF ist vollständig DSGVO-konform. Da die gesamte Dateiverarbeitung lokal in Ihrem Browser erfolgt und wir Ihre Dateien nie sammeln oder übertragen, haben wir keinen Zugang zu Ihren Daten. Dies stellt sicher, dass Sie immer die Kontrolle über Ihre Dokumente haben."
     },
     "dataStorage": {
-      "question": "Speichern oder verfolgen Sie meine Dateien?",
-      "answer": "Nein. Wir speichern, verfolgen oder protokollieren Ihre Dateien niemals. Alles, was Sie auf BentoPDF tun, geschieht im Speicher Ihres Browsers und verschwindet, sobald Sie die Seite schließen. Es gibt keine Uploads, keine Verlaufsprotokolle und keine Server."
+      "question": "Speichert oder verfolgt ihr meine Dateien?",
+      "answer": "Nein. Wir speichern, verfolgen oder protokollieren Ihre Dateien niemals. Alles, was Sie in BentoPDF tun, geschieht im Speicher Ihres Browsers und verschwindet, sobald Sie die Seite schließen. Es gibt keine Uploads, keine Verlaufsprotokolle und keine Server."
     },
     "different": {
       "question": "Was unterscheidet BentoPDF von anderen PDF-Werkzeugen?",
-      "answer": "Die meisten PDF-Werkzeuge laden Ihre Dateien zur Verarbeitung auf einen Server hoch. BentoPDF tut das nie. Wir verwenden sichere, moderne Webtechnologie, um Ihre Dateien direkt in Ihrem Browser zu verarbeiten. Das bedeutet schnellere Leistung, stärkere Privatsphäre und vollständige Sicherheit."
+      "answer": "Die meisten PDF-Werkzeuge laden Ihre Dateien zur Verarbeitung auf einen Server hoch. BentoPDF tut das nie. Wir verwenden sichere, moderne Webtechnologie, um Dateien direkt in Ihrem Browser zu verarbeiten. Das bedeutet schnellere Verarbeitung, stärkere Privatsphäre und vollständige Sicherheit."
     },
     "browserBased": {
       "question": "Wie schützt mich die browserbasierte Verarbeitung?",
-      "answer": "Durch die vollständige Ausführung in Ihrem Browser stellt BentoPDF sicher, dass Ihre Dateien nie Ihr Gerät verlassen. Dies eliminiert die Risiken von Server-Hacks, Datenschutzverletzungen oder unbefugtem Zugriff. Ihre Dateien bleiben Ihre — immer."
+      "answer": "Durch die vollständige Ausführung in Ihrem Browser stellt BentoPDF sicher, dass Ihre Dateien nie Ihr Gerät verlassen. Dies eliminiert die Risiken von Server-Hacks, Datenschutzverletzungen oder unbefugtem Zugriff. Ihre Dateien gehören Ihnen, immer."
     },
     "analytics": {
-      "question": "Verwenden Sie Cookies oder Analysen, um mich zu verfolgen?",
-      "answer": "Uns liegt Ihre Privatsphäre am Herzen. BentoPDF verfolgt keine persönlichen Informationen. Wir verwenden Simple Analytics ausschließlich, um anonyme Besucherzahlen zu sehen. Das bedeutet, wir können wissen, wie viele Benutzer unsere Seite besuchen, aber wir wissen nie, wer Sie sind. Simple Analytics ist vollständig DSGVO-konform und respektiert Ihre Privatsphäre."
+      "question": "Verwendet ihr Cookies oder Analysen, um mich zu verfolgen?",
+      "answer": "Nein. BentoPDF verfolgt Sie in keiner Weise. Wir verwenden keine Cookies, keine Analysetools und keine Tracking-Skripte – auch nicht auf der Live-Website bentopdf.com. Wir wissen nie, wer Sie sind oder was Sie mit den Tools tun."
     }
   },
   "testimonials": {
@@ -179,7 +227,7 @@
   },
   "support": {
     "title": "Gefällt Ihnen meine Arbeit?",
-    "description": "BentoPDF ist ein Leidenschaftsprojekt, entwickelt um ein kostenloses, privates und leistungsstarkes PDF-Toolkit für alle bereitzustellen. Wenn Sie es nützlich finden, erwägen Sie, die Entwicklung zu unterstützen. Jeder Kaffee hilft!",
+    "description": "BentoPDF ist eine Herzensangelegenheit, entwickelt, um ein kostenloses, privates und leistungsstarkes PDF-Toolkit für alle bereitzustellen. Wenn Sie es nützlich finden, erwägen Sie gerne, die Entwicklung zu unterstützen. Jeder Kaffee hilft!",
     "buyMeCoffee": "Kauf mir einen Kaffee"
   },
   "footer": {
@@ -189,10 +237,16 @@
     "aboutUs": "Über uns",
     "faqLink": "FAQ",
     "contactUs": "Kontakt",
+    "tools": "Werkzeuge",
+    "pdfConverter": "PDF-Konverter",
+    "pdfSecurity": "PDF-Sicherheit",
+    "mergeSplit": "PDF zusammenführen und teilen",
     "legal": "Rechtliches",
     "termsAndConditions": "Nutzungsbedingungen",
     "privacyPolicy": "Datenschutzrichtlinie",
-    "followUs": "Folgen Sie uns"
+    "followUs": "Folgen Sie uns",
+    "privacyShort": "Datenschutz",
+    "termsShort": "AGB"
   },
   "merge": {
     "title": "PDFs zusammenführen",
@@ -202,12 +256,12 @@
     "howItWorks": "So funktioniert es:",
     "fileModeInstructions": [
       "Klicken und ziehen Sie das Symbol, um die Reihenfolge der Dateien zu ändern.",
-      "Im Feld \"Seiten\" für jede Datei können Sie Bereiche angeben (z.B. \"1-3, 5\"), um nur diese Seiten zusammenzuführen.",
+      "Im Feld \"Seiten\" für jede Datei können Sie Bereiche angeben (z. B. \"1-3, 5\"), um nur diese Seiten zusammenzuführen.",
       "Lassen Sie das Feld \"Seiten\" leer, um alle Seiten dieser Datei einzuschließen."
     ],
     "pageModeInstructions": [
       "Alle Seiten Ihrer hochgeladenen PDFs werden unten angezeigt.",
-      "Ziehen Sie einfach die einzelnen Seitenvorschauen per Drag & Drop, um die gewünschte Reihenfolge für Ihre neue Datei zu erstellen."
+      "Ziehen Sie einfach die einzelnen Seitenvorschauen per Drag & Drop, um die gewünschte Reihenfolge für die neue Datei zu erstellen."
     ],
     "mergePdfs": "PDFs zusammenführen"
   },
@@ -223,10 +277,14 @@
     "add": "Hinzufügen",
     "remove": "Entfernen",
     "loading": "Laden...",
+    "loadingPageCount": "Seitenanzahl wird geladen...",
     "error": "Fehler",
-    "success": "Erfolg",
+    "success": "Erfolgreich",
     "file": "Datei",
-    "files": "Dateien"
+    "files": "Dateien",
+    "close": "Schließen",
+    "convert": "Konvertieren",
+    "unknownError": "Unbekannter Fehler"
   },
   "about": {
     "hero": {
@@ -235,27 +293,28 @@
       "noCompromises": "Ohne Kompromisse."
     },
     "mission": {
-      "title": "Unsere Mission",
-      "description": "Die umfassendste PDF-Toolbox bereitzustellen, die Ihre Privatsphäre respektiert und niemals eine Bezahlung verlangt. Wir glauben, dass wichtige Dokumentenwerkzeuge für jeden, überall und ohne Barrieren zugänglich sein sollten."
+      "title": "Unsere",
+      "titleDim": "Mission",
+      "description": "Die umfassendste PDF-Toolbox bereitzustellen, die Ihre Privatsphäre respektiert und niemals Geld kostet. Wir glauben, dass wichtige Dokumentenwerkzeuge für alle, überall und ohne Barrieren zugänglich sein sollten."
     },
     "philosophy": {
       "label": "Unsere Kernphilosophie",
       "title": "Privatsphäre zuerst. Immer.",
-      "description": "In einer Zeit, in der Daten eine Ware sind, gehen wir einen anderen Weg. Die gesamte Verarbeitung für Bentopdf-Werkzeuge erfolgt lokal in Ihrem Browser. Das bedeutet, Ihre Dateien berühren niemals unsere Server, wir sehen Ihre Dokumente nie und verfolgen nicht, was Sie tun. Ihre Dokumente bleiben vollständig und unmissverständlich privat. Es ist nicht nur eine Funktion; es ist unser Fundament."
+      "description": "In einer Zeit, in der Daten eine Ware sind, gehen wir einen anderen Weg. Die gesamte Verarbeitung für BentoPDF-Werkzeuge erfolgt lokal in Ihrem Browser. Das bedeutet, Ihre Dateien berühren niemals unsere Server, wir sehen Ihre Dokumente nie und verfolgen nicht, was Sie tun. Ihre Dokumente bleiben voll und ganz privat, ohne Hintertürchen. Privatsphäre ist nicht nur eine Funktion, sie ist unser Fundament."
     },
     "whyBentopdf": {
       "title": "Warum",
       "speed": {
-        "title": "Für Geschwindigkeit gebaut",
+        "title": "Für Schnelligkeit gebaut",
         "description": "Kein Warten auf Uploads oder Downloads zu einem Server. Durch die Verarbeitung von Dateien direkt in Ihrem Browser mit modernen Webtechnologien wie WebAssembly bieten wir unvergleichliche Geschwindigkeit für alle unsere Werkzeuge."
       },
       "free": {
         "title": "Komplett kostenlos",
-        "description": "Keine Testversionen, keine Abonnements, keine versteckten Gebühren und keine \"Premium\"-Funktionen als Geiseln. Wir glauben, leistungsstarke PDF-Werkzeuge sollten ein öffentliches Gut sein, kein Profitcenter."
+        "description": "Keine Testversionen, kein Abo, keine versteckten Gebühren und keine \"Premium\"-Funktionen als Geiseln. Wir glauben, leistungsstarke PDF-Werkzeuge sollten ein öffentliches Gut sein, kein Profitcenter."
       },
       "noAccount": {
         "title": "Kein Konto erforderlich",
-        "description": "Beginnen Sie sofort mit der Nutzung eines beliebigen Werkzeugs. Wir brauchen weder Ihre E-Mail noch ein Passwort oder persönliche Informationen. Ihr Workflow sollte reibungslos und anonym sein."
+        "description": "Beginnen Sie sofort mit der Nutzung eines beliebigen Werkzeugs. Wir brauchen weder Ihre E-Mail noch ein Passwort oder sonstige persönliche Informationen. Ihre Arbeit sollte reibungslos und anonym sein."
       },
       "openSource": {
         "title": "Open-Source-Geist",
@@ -264,14 +323,14 @@
     },
     "cta": {
       "title": "Bereit loszulegen?",
-      "description": "Schließen Sie sich Tausenden von Benutzern an, die Bentopdf für ihre täglichen Dokumentenbedürfnisse vertrauen. Erleben Sie den Unterschied, den Privatsphäre und Leistung machen können.",
+      "description": "Schließen Sie sich Tausenden von Nutzern an, die BentoPDF bei ihrer täglichen Arbeit vertrauen. Erleben Sie den Unterschied, den Privatsphäre und Leistung machen können.",
       "button": "Alle Werkzeuge erkunden"
     }
   },
   "contact": {
     "title": "Kontakt aufnehmen",
-    "subtitle": "Wir freuen uns, von Ihnen zu hören. Ob Sie eine Frage, Feedback oder eine Funktionsanfrage haben, zögern Sie nicht, uns zu kontaktieren.",
-    "email": "Sie können uns direkt per E-Mail erreichen unter:"
+    "subtitle": "Wir freuen uns, von Ihnen zu hören. Ob Sie eine Frage, Feedback oder einen Funktionswunsch haben, schreiben Sie uns gerne!",
+    "email": "Sie können uns per E-Mail unter dieser Adresse erreichen:"
   },
   "licensing": {
     "title": "Lizenzierung für",
@@ -299,9 +358,12 @@
     "download": "Download:",
     "downloadSelected": "Auswahl herunterladen",
     "exportPdf": "PDF exportieren",
-    "uploadPdfFiles": "PDF-Dateien auswählen",
-    "dragAndDrop": "PDF-Dateien hierhin ziehen oder klicken zum Auswählen",
+    "uploadPdfFiles": "PDF- oder Bilddateien auswählen",
+    "dragAndDrop": "PDF- oder Bilddateien hierhin ziehen oder klicken zum Auswählen",
     "selectFiles": "Dateien auswählen",
+    "dropToAdd": "PDF- oder Bilddateien zum Hinzufügen ablegen",
+    "convertingImages": "Bilder werden in PDF konvertiert...",
+    "failedToConvertImages": "Bilder konnten nicht in PDF konvertiert werden.",
     "renderingPages": "Seiten werden gerendert...",
     "actions": {
       "duplicatePage": "Diese Seite duplizieren",
@@ -315,9 +377,19 @@
     "selectOnePage": "Bitte wählen Sie mindestens eine Seite zum Herunterladen aus.",
     "noPages": "Keine Seiten",
     "noPagesToExport": "Keine Seiten zum Exportieren vorhanden.",
-    "renderingTitle": "Seiten-Vorschau wird gerendert",
+    "renderingTitle": "Seitenvorschau wird gerendert",
     "errorRendering": "Fehler beim Rendern der Seitenvorschau",
     "error": "Fehler",
     "failedToLoad": "Laden fehlgeschlagen"
+  },
+  "simpleMode": {
+    "title": "PDF-Werkzeuge",
+    "subtitle": "Wählen Sie ein Werkzeug aus, um zu beginnen"
+  },
+  "disabledTool": {
+    "title": "Werkzeug nicht verfügbar",
+    "heading": "Dieses Werkzeug wurde deaktiviert",
+    "message": "Dieses Werkzeug ist in Ihrer Installation nicht verfügbar. Wenden Sie sich an Ihren Administrator, um weitere Informationen zu erhalten.",
+    "backHome": "Zurück zur Startseite"
   }
 }

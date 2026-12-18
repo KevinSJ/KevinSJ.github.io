@@ -1,0 +1,1 @@
+import{t as e}from"./wasm-provider-4B_53T2v.js";function t(t){let n=e.getUrl(t);if(n)return console.log(`[WASM Config] Using configured URL for ${t}: ${n}`),n;console.warn(`[WASM Config] No URL configured for ${t}. Feature unavailable.`)}function n(t){return e.isConfigured(t)}export{n,t};

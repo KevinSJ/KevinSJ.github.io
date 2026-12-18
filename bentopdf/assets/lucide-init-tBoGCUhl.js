@@ -1,0 +1,1 @@
+import{n as e,t}from"./lucide-BdUpEcS7.js";document.addEventListener(`DOMContentLoaded`,()=>{t({icons:e})});

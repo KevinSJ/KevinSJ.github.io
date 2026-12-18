@@ -5,8 +5,12 @@
     "contact": "Contact",
     "licensing": "Licence",
     "allTools": "Tous les outils",
+    "docs": "Docs",
     "openMainMenu": "Ouvrir le menu principal",
-    "language": "Langue"
+    "language": "Langue",
+    "searchLanguage": "Rechercher une langue…",
+    "noLanguagesFound": "Aucune langue trouvée",
+    "breadcrumb": "Fil d'Ariane"
   },
   "donation": {
     "message": "Vous aimez BentoPDF ? Aidez-nous à le garder open source !",
@@ -66,7 +70,46 @@
     "pdfOrImages": "PDF ou images",
     "filesNeverLeave": "Vos fichiers restent sur votre appareil.",
     "addMore": "Ajouter d’autres fichiers",
-    "clearAll": "Tout effacer"
+    "clearAll": "Tout effacer",
+    "clearFiles": "Effacer les fichiers",
+    "hints": {
+      "singlePdf": "Un seul fichier PDF",
+      "pdfFile": "Fichier PDF",
+      "multiplePdfs2": "Plusieurs fichiers PDF (au moins 2)",
+      "bmpImages": "Images BMP",
+      "oneOrMorePdfs": "Un ou plusieurs fichiers PDF",
+      "pdfDocuments": "Documents PDF",
+      "oneOrMoreCsv": "Un ou plusieurs fichiers CSV",
+      "multiplePdfsSupported": "Plusieurs fichiers PDF pris en charge",
+      "singleOrMultiplePdfs": "Un ou plusieurs fichiers PDF pris en charge",
+      "singlePdfFile": "Un seul fichier PDF",
+      "pdfWithForms": "Fichier PDF avec champs de formulaire",
+      "heicImages": "Images HEIC/HEIF",
+      "jpgImages": "Images JPG, JPEG, JP2, JPX",
+      "pdfsOrImages": "PDFs ou images",
+      "oneOrMoreOdt": "Un ou plusieurs fichiers ODT",
+      "singlePdfOnly": "Un seul fichier PDF uniquement",
+      "pdfFiles": "Fichiers PDF",
+      "multiplePdfs": "Plusieurs fichiers PDF",
+      "pngImages": "Images PNG",
+      "pdfFilesOneOrMore": "Fichiers PDF (un ou plusieurs)",
+      "oneOrMoreRtf": "Un ou plusieurs fichiers RTF",
+      "svgGraphics": "Graphiques SVG",
+      "tiffImages": "Images TIFF",
+      "webpImages": "Images WebP"
+    }
+  },
+  "howItWorks": {
+    "title": "Comment ça marche",
+    "step1Title": "Téléverser le fichier",
+    "step1": "Cliquez ou glissez votre fichier ici",
+    "step2Title": "Traiter",
+    "step2": "Cliquez sur le bouton de traitement",
+    "step3Title": "Télécharger",
+    "step3": "Enregistrez votre fichier traité instantanément"
+  },
+  "relatedTools": {
+    "title": "Outils PDF associés"
   },
   "loader": {
     "processing": "Traitement en cours..."
@@ -93,6 +136,10 @@
     "resetToDefaults": "Rétablir les paramètres par défaut",
     "fullWidthMode": "Mode pleine largeur",
     "fullWidthDescription": "Utiliser toute la largeur de l’écran au lieu d’un affichage centré",
+    "compactMode": "Mode compact",
+    "compactModeDescription": "Afficher les outils sous forme de liste compacte au lieu de cartes",
+    "advancedSettings": "Paramètres avancés",
+    "advancedSettingsDescription": "Configurer les modules de traitement externes (PyMuPDF, Ghostscript, CoherentPDF)",
     "settingsAutoSaved": "Les paramètres sont enregistrés automatiquement",
     "clickToSet": "Cliquez pour définir",
     "pressKeys": "Appuyez sur les touches...",
@@ -139,6 +186,7 @@
   "faq": {
     "title": "Questions",
     "questions": "fréquentes",
+    "sectionTitle": "Questions fréquemment posées",
     "isFree": {
       "question": "BentoPDF est-il vraiment gratuit ?",
       "answer": "Oui, totalement. Tous les outils BentoPDF sont 100 % gratuits, sans limite de fichiers, sans inscription et sans filigrane. Nous pensons que chacun doit avoir accès à des outils PDF simples et puissants, sans barrière payante."
@@ -175,7 +223,7 @@
   "testimonials": {
     "title": "Ce que disent",
     "users": "nos utilisateurs",
-    "say": ""
+    "say": " "
   },
   "support": {
     "title": "Vous aimez ce projet ?",
@@ -189,10 +237,16 @@
     "aboutUs": "À propos",
     "faqLink": "FAQ",
     "contactUs": "Nous contacter",
+    "tools": "Outils",
+    "pdfConverter": "Convertisseur PDF",
+    "pdfSecurity": "Sécurité PDF",
+    "mergeSplit": "Fusionner et diviser des PDF",
     "legal": "Mentions légales",
     "termsAndConditions": "Conditions générales",
     "privacyPolicy": "Politique de confidentialité",
-    "followUs": "Nous suivre"
+    "followUs": "Nous suivre",
+    "privacyShort": "Confidentialité",
+    "termsShort": "Conditions"
   },
   "merge": {
     "title": "Fusionner des PDF",
@@ -223,10 +277,14 @@
     "add": "Ajouter",
     "remove": "Retirer",
     "loading": "Chargement...",
+    "loadingPageCount": "Chargement des pages…",
     "error": "Erreur",
     "success": "Succès",
     "file": "Fichier",
-    "files": "Fichiers"
+    "files": "Fichiers",
+    "close": "Fermer",
+    "convert": "Convertir",
+    "unknownError": "Erreur inconnue"
   },
   "about": {
     "hero": {
@@ -235,7 +293,8 @@
       "noCompromises": "Sans compromis."
     },
     "mission": {
-      "title": "Notre mission",
+      "title": "Notre",
+      "titleDim": "mission",
       "description": "Proposer la palette d’outils PDF la plus complète, tout en respectant votre vie privée et sans jamais demander de paiement. Les outils essentiels doivent être accessibles à tous, partout, sans barrières."
     },
     "philosophy": {
@@ -299,9 +358,12 @@
     "download": "Téléchargement :",
     "downloadSelected": "Télécharger la sélection",
     "exportPdf": "Exporter en PDF",
-    "uploadPdfFiles": "Sélectionner des fichiers PDF",
-    "dragAndDrop": "Glissez-déposez vos fichiers PDF ici ou cliquez pour sélectionner",
+    "uploadPdfFiles": "Sélectionner des fichiers PDF ou des images",
+    "dragAndDrop": "Glissez-déposez vos fichiers PDF ou images ici, ou cliquez pour sélectionner",
     "selectFiles": "Sélectionner des fichiers",
+    "dropToAdd": "Déposez des fichiers PDF ou images à ajouter",
+    "convertingImages": "Conversion des images en PDF...",
+    "failedToConvertImages": "Échec de la conversion des images en PDF.",
     "renderingPages": "Rendu des pages...",
     "actions": {
       "duplicatePage": "Dupliquer cette page",
@@ -319,5 +381,15 @@
     "errorRendering": "Échec du rendu des miniatures",
     "error": "Erreur",
     "failedToLoad": "Échec du chargement"
+  },
+  "simpleMode": {
+    "title": "Outils PDF",
+    "subtitle": "Sélectionnez un outil pour commencer"
+  },
+  "disabledTool": {
+    "title": "Outil indisponible",
+    "heading": "Cet outil a été désactivé",
+    "message": "Cet outil n'est pas disponible dans votre déploiement. Contactez votre administrateur pour plus d'informations.",
+    "backHome": "Retour à l'accueil"
   }
 }

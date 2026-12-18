@@ -5,8 +5,12 @@
     "contact": "Kontak",
     "licensing": "Lisensi",
     "allTools": "Semua Alat",
+    "docs": "Docs",
     "openMainMenu": "Buka menu utama",
-    "language": "Bahasa"
+    "language": "Bahasa",
+    "searchLanguage": "Cari bahasa…",
+    "noLanguagesFound": "Bahasa tidak ditemukan",
+    "breadcrumb": "Navigasi breadcrumb"
   },
   "donation": {
     "message": "Suka BentoPDF? Bantu kami menjaganya tetap gratis dan sumber terbuka!",
@@ -66,7 +70,46 @@
     "pdfOrImages": "PDF atau Gambar",
     "filesNeverLeave": "File Anda tidak pernah meninggalkan perangkat Anda.",
     "addMore": "Tambah Lebih Banyak File",
-    "clearAll": "Hapus Semua"
+    "clearAll": "Hapus Semua",
+    "clearFiles": "Hapus file",
+    "hints": {
+      "singlePdf": "Satu file PDF",
+      "pdfFile": "File PDF",
+      "multiplePdfs2": "Beberapa file PDF (minimal 2)",
+      "bmpImages": "Gambar BMP",
+      "oneOrMorePdfs": "Satu atau lebih file PDF",
+      "pdfDocuments": "Dokumen PDF",
+      "oneOrMoreCsv": "Satu atau lebih file CSV",
+      "multiplePdfsSupported": "Beberapa file PDF didukung",
+      "singleOrMultiplePdfs": "Satu atau beberapa file PDF didukung",
+      "singlePdfFile": "Satu file PDF",
+      "pdfWithForms": "File PDF dengan kolom formulir",
+      "heicImages": "Gambar HEIC/HEIF",
+      "jpgImages": "Gambar JPG, JPEG, JP2, JPX",
+      "pdfsOrImages": "PDF atau gambar",
+      "oneOrMoreOdt": "Satu atau lebih file ODT",
+      "singlePdfOnly": "Hanya satu file PDF",
+      "pdfFiles": "File PDF",
+      "multiplePdfs": "Beberapa file PDF",
+      "pngImages": "Gambar PNG",
+      "pdfFilesOneOrMore": "File PDF (satu atau lebih)",
+      "oneOrMoreRtf": "Satu atau lebih file RTF",
+      "svgGraphics": "Grafik SVG",
+      "tiffImages": "Gambar TIFF",
+      "webpImages": "Gambar WebP"
+    }
+  },
+  "howItWorks": {
+    "title": "Cara Kerja",
+    "step1Title": "Unggah File",
+    "step1": "Klik atau seret file Anda ke sini",
+    "step2Title": "Proses",
+    "step2": "Klik tombol proses untuk memulai",
+    "step3Title": "Unduh",
+    "step3": "Simpan file yang diproses secara instan"
+  },
+  "relatedTools": {
+    "title": "Alat PDF Terkait"
   },
   "loader": {
     "processing": "Memproses..."
@@ -93,6 +136,10 @@
     "resetToDefaults": "Atur Ulang ke Default",
     "fullWidthMode": "Mode Lebar Penuh",
     "fullWidthDescription": "Gunakan lebar layar penuh untuk semua alat, bukan wadah yang dipusatkan",
+    "compactMode": "Mode Ringkas",
+    "compactModeDescription": "Tampilkan alat sebagai daftar ringkas, bukan kartu",
+    "advancedSettings": "Pengaturan Lanjutan",
+    "advancedSettingsDescription": "Konfigurasi modul pemrosesan eksternal (PyMuPDF, Ghostscript, CoherentPDF)",
     "settingsAutoSaved": "Pengaturan disimpan secara otomatis",
     "clickToSet": "Klik untuk mengatur",
     "pressKeys": "Tekan tombol...",
@@ -139,6 +186,7 @@
   "faq": {
     "title": "Pertanyaan yang Sering Diajukan",
     "questions": "Pertanyaan",
+    "sectionTitle": "Pertanyaan yang Sering Diajukan",
     "isFree": {
       "question": "Apakah BentoPDF benar-benar gratis?",
       "answer": "Ya, tentu saja. Semua alat di BentoPDF 100% gratis digunakan, tanpa batas file, tanpa pendaftaran, dan tanpa watermark. Kami percaya semua orang berhak mendapatkan akses ke alat PDF sederhana dan kuat tanpa paywall."
@@ -165,11 +213,11 @@
     },
     "browserBased": {
       "question": "Bagaimana pemrosesan berbasis browser menjaga keamanan saya?",
-      "answer": "Dengan berjalan sepenuhnya di dalam browser Anda, BentoPDF memastikan file Anda tidak pernah meninggalkan perangkat Anda. Ini menghilangkan risiko peretasan server, pelanggaran data, atau akses tidak sah. File Anda tetap milik Anda—selalu."
+      "answer": "Dengan berjalan sepenuhnya di dalam browser Anda, BentoPDF memastikan file Anda tidak pernah meninggalkan perangkat Anda. Ini menghilangkan risiko peretasan server, pelanggaran data, atau akses tidak sah. File Anda tetap milik Anda, selalu."
     },
     "analytics": {
       "question": "Apakah Anda menggunakan cookie atau analitik untuk melacak saya?",
-      "answer": "Kami peduli dengan privasi Anda. BentoPDF tidak melacak informasi pribadi. Kami menggunakan Simple Analytics hanya untuk melihat jumlah kunjungan anonim. Ini berarti kami dapat mengetahui berapa banyak pengguna yang mengunjungi situs kami, tetapi kami tidak pernah tahu siapa Anda. Simple Analytics sepenuhnya patuh GDPR dan menghormati privasi Anda."
+      "answer": "Tidak. BentoPDF sama sekali tidak melacak Anda. Kami tidak menggunakan cookie, analitik, atau skrip pelacakan apa pun, bahkan di situs web langsung bentopdf.com. Kami tidak pernah tahu siapa Anda atau apa yang Anda lakukan dengan alat-alat ini."
     }
   },
   "testimonials": {
@@ -189,10 +237,16 @@
     "aboutUs": "Tentang Kami",
     "faqLink": "FAQ",
     "contactUs": "Hubungi Kami",
+    "tools": "Alat",
+    "pdfConverter": "Konverter PDF",
+    "pdfSecurity": "Keamanan PDF",
+    "mergeSplit": "Gabung dan pisah PDF",
     "legal": "Hukum",
     "termsAndConditions": "Syarat dan Ketentuan",
     "privacyPolicy": "Kebijakan Privasi",
-    "followUs": "Ikuti Kami"
+    "followUs": "Ikuti Kami",
+    "privacyShort": "Privasi",
+    "termsShort": "Ketentuan"
   },
   "merge": {
     "title": "Gabung PDF",
@@ -223,10 +277,14 @@
     "add": "Tambah",
     "remove": "Hapus",
     "loading": "Memuat...",
+    "loadingPageCount": "Memuat halaman...",
     "error": "Kesalahan",
     "success": "Berhasil",
     "file": "File",
-    "files": "File"
+    "files": "File",
+    "close": "Tutup",
+    "convert": "Konversi",
+    "unknownError": "Kesalahan tidak diketahui"
   },
   "about": {
     "hero": {
@@ -235,13 +293,14 @@
       "noCompromises": "Tidak ada kompromi."
     },
     "mission": {
-      "title": "Misi Kami",
+      "title": "Misi",
+      "titleDim": "Kami",
       "description": "Untuk menyediakan toolbox PDF paling komprehensif yang menghormati privasi Anda dan tidak pernah meminta pembayaran. Kami percaya alat dokumen penting harus dapat diakses oleh semua orang, di mana saja, tanpa hambatan."
     },
     "philosophy": {
       "label": "Filosofi Inti Kami",
       "title": "Privasi Yang Utama. Selalu.",
-      "description": "Di era di mana data adalah komoditas, kami mengambil pendekatan berbeda. Semua pemrosesan untuk alat Bentopdf terjadi secara lokal di browser Anda. Ini berarti file Anda tidak pernah menyentuh server kami, kami tidak pernah melihat dokumen Anda, dan kami tidak melacak apa yang Anda lakukan. Dokumen Anda tetap utuh dan privat secara tegas. Ini bukan hanya fitur; ini adalah fondasi kami."
+      "description": "Di era di mana data adalah komoditas, kami mengambil pendekatan berbeda. Semua pemrosesan untuk alat BentoPDF terjadi secara lokal di browser Anda. Ini berarti file Anda tidak pernah menyentuh server kami, kami tidak pernah melihat dokumen Anda, dan kami tidak melacak apa yang Anda lakukan. Dokumen Anda tetap utuh dan privat secara tegas. Ini bukan hanya fitur; ini adalah fondasi kami."
     },
     "whyBentopdf": {
       "title": "Mengapa",
@@ -264,7 +323,7 @@
     },
     "cta": {
       "title": "Siap untuk memulai?",
-      "description": "Bergabunglah dengan ribuan pengguna yang percaya Bentopdf untuk kebutuhan dokumen harian mereka. Rasakan bedanya privasi dan performa yang ditawarkan.",
+      "description": "Bergabunglah dengan ribuan pengguna yang percaya BentoPDF untuk kebutuhan dokumen harian mereka. Rasakan bedanya privasi dan performa yang ditawarkan.",
       "button": "Jelajahi Semua Alat"
     }
   },
@@ -282,8 +341,8 @@
     "upload": "Unggah",
     "addBlankPage": "Tambah Halaman Kosong",
     "edit": "Edit:",
-    "undo": "Undo",
-    "redo": "Redo",
+    "undo": "Urungkan",
+    "redo": "Ulangi",
     "reset": "Atur Ulang",
     "selection": "Pilihan:",
     "selectAll": "Pilih Semua",
@@ -291,7 +350,7 @@
     "rotate": "Putar:",
     "rotateLeft": "Kiri",
     "rotateRight": "Kanan",
-    "transform": "Transform:",
+    "transform": "Transformasi:",
     "duplicate": "Duplikat",
     "split": "Pisah",
     "clear": "Hapus:",
@@ -299,9 +358,12 @@
     "download": "Unduh:",
     "downloadSelected": "Unduh yang Dipilih",
     "exportPdf": "Ekspor PDF",
-    "uploadPdfFiles": "Pilih File PDF",
-    "dragAndDrop": "Seret dan jatuhkan file PDF di sini, atau klik untuk memilih",
+    "uploadPdfFiles": "Pilih File PDF atau Gambar",
+    "dragAndDrop": "Seret dan jatuhkan file PDF atau gambar di sini, atau klik untuk memilih",
     "selectFiles": "Pilih File",
+    "dropToAdd": "Jatuhkan file PDF atau gambar untuk menambahkan",
+    "convertingImages": "Mengonversi gambar ke PDF...",
+    "failedToConvertImages": "Gagal mengonversi gambar ke PDF.",
     "renderingPages": "Merender halaman...",
     "actions": {
       "duplicatePage": "Duplikat halaman ini",
@@ -319,5 +381,15 @@
     "errorRendering": "Gagal merender thumbnail halaman",
     "error": "Kesalahan",
     "failedToLoad": "Gagal memuat"
+  },
+  "simpleMode": {
+    "title": "Alat PDF",
+    "subtitle": "Pilih alat untuk memulai"
+  },
+  "disabledTool": {
+    "title": "Alat Tidak Tersedia",
+    "heading": "Alat ini telah dinonaktifkan",
+    "message": "Alat ini tidak tersedia dalam penerapan Anda. Hubungi administrator Anda untuk informasi lebih lanjut.",
+    "backHome": "Kembali ke Beranda"
   }
 }
