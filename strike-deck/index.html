@@ -4,8 +4,8 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
   <title>Strike Deck — Educational Stock Options Card Game (Go + WebAssembly)</title>
-  <meta name="description" content="Learn stock options concepts and practical trading strategies through an interactive leveled card game powered by Go, WebAssembly, and Black-Scholes-Merton pricing. Educational purposes only." />
-  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23162020'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' fill='%23FFFDF9' font-family='Georgia,serif' font-weight='700' font-size='28'%3ESD%3C/text%3E%3C/svg%3E" />
+  <meta name="description" content="Learn stock options concepts and practical trading strategies with Haru, your interactive Live2D mentor, in a leveled card game powered by Go, WebAssembly, and Black-Scholes-Merton pricing. Educational purposes only." />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23132220'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' fill='%23FFFDF9' font-family='Georgia,serif' font-weight='700' font-size='28'%3ESD%3C/text%3E%3C/svg%3E" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
@@ -17,11 +17,25 @@
       <div class="boot-card">
         <div class="brand-mark lg">SD</div>
         <h1>Strike Deck</h1>
-        <p>Loading Go WebAssembly options pricing engine…</p>
+        <p>Summoning Haru &amp; loading Go WebAssembly options engine…</p>
         <p class="micro-disclaimer">For Educational Purposes Only — Simulated $1,000,000 paper portfolio. Not financial advice.</p>
       </div>
     </div>
   </div>
+
+  <!-- Persistent Live2D stage lives outside #app so WebGL never reloads across renders -->
+  <aside id="haru-stage" class="haru-stage mode-title" aria-label="Haru Options Guide">
+    <div id="haru-bubble" class="haru-bubble"></div>
+    <div class="haru-canvas-wrap">
+      <div class="haru-halo" aria-hidden="true"></div>
+      <canvas id="haru-canvas" aria-label="Haru Live2D anime mentor"></canvas>
+    </div>
+    <button id="haru-fab" class="haru-fab" type="button" data-haru-action="haru-toggle" aria-label="Show Haru Guide" style="display:none">
+      <span class="haru-fab-dot"></span><span>Ask Haru</span>
+    </button>
+  </aside>
+
+  <script src="live2d/l2d.min.js"></script>
   <script src="wasm_exec.js"></script>
   <script>
     const go = new Go();
