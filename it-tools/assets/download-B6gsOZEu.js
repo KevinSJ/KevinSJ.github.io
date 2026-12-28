@@ -1,0 +1,1 @@
+import{C as e,K as t,P as n,b as r,lt as i,mt as a}from"./vue.runtime.esm-bundler-oxK4LWpX.js";i(),n();var o={viewBox:`0 0 24 24`,width:`1.2em`,height:`1.2em`};function s(n,i){return t(),e(`svg`,o,[...i[0]||=[r(`path`,{fill:`currentColor`,d:`M5 20h14v-2H5m14-9h-4V3H9v6H5l7 7z`},null,-1)]])}var c=a({name:`mdi-download`,render:s});export{c as t};

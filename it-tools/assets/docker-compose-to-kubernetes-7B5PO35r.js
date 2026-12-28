@@ -1,0 +1,10 @@
+import{$t as e,C as t,D as n,Dt as r,Ft as i,J as a,K as o,P as s,S as c,b as l,ft as u,it as d,k as f,lt as p,m,vt as h,y as g}from"./vue.runtime.esm-bundler-oxK4LWpX.js";import{t as _}from"./TextareaCopyable-CyjuCNUa.js";import{t as v}from"./Alert-DYc0Zl85.js";import{t as y}from"./Divider-DE_K_rAJ.js";import{n as b}from"./vue-i18n.runtime-DYrrSVxH.js";import{t as x}from"./c-label-Cfp74AiJ.js";import{t as S}from"./c-monaco-editor-BGS8R8qg.js";import{t as C}from"./dist-C-BxInkT.js";s(),p(),i();var w=C(),T={relative:``,"w-full":``},E={key:0},D=f({__name:`docker-compose-to-kubernetes`,setup(i){let{t:s}=b(),f=h(`version: '3.3'
+services:
+    nginx:
+        ports:
+            - '80:80'
+        volumes:
+            - '/var/run/docker.sock:/tmp/docker.sock:ro'
+        restart: always
+        image: nginx`),p=g(()=>{try{return{kubeYaml:(0,w.convert)(f.value.trim()),errors:[]}}catch(e){return{kubeYaml:`#see error messages`,errors:e.toString().split(`
+`)}}}),C=g(()=>p.value.errors),D=g(()=>p.value.kubeYaml),O={automaticLayout:!0,formatOnType:!0,formatOnPaste:!0};return(i,p)=>{let h=S,g=x,b=v,w=y;return o(),t(`div`,null,[n(g,{label:r(s)(`tools.docker-compose-to-kubernetes.texts.label-paste-your-docker-compose-file-content`)},{default:d(()=>[l(`div`,T,[n(h,{value:r(f),"onUpdate:value":p[0]||=e=>u(f)?f.value=e:null,theme:`vs-dark`,language:`yaml`,height:`250px`,options:O},null,8,[`value`])])]),_:1},8,[`label`]),r(C).length>0?(o(),t(`div`,E,[n(b,{title:r(s)(`tools.docker-compose-to-kubernetes.texts.title-the-following-errors-occured`),type:`error`,"mt-5":``},{default:d(()=>[l(`ul`,null,[(o(!0),t(m,null,a(r(C),(n,r)=>(o(),t(`li`,{key:r},e(n),1))),128))])]),_:1},8,[`title`])])):c(``,!0),n(w),n(_,{value:r(D),language:`yaml`,"copy-placement":`outside`},null,8,[`value`])])}}});export{D as default};

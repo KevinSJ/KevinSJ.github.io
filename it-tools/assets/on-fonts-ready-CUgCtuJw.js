@@ -1,0 +1,1 @@
+import{P as e,V as t,W as n}from"./vue.runtime.esm-bundler-oxK4LWpX.js";import{n as r}from"./utils-DTFQqneo.js";e();var i=r?document?.fonts?.ready:void 0,a=!1;i===void 0?a=!0:i.then(()=>{a=!0});function o(e){if(a)return;let r=!1;n(()=>{a||i?.then(()=>{r||e()})}),t(()=>{r=!0})}export{o as t};

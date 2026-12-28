@@ -1,0 +1,66 @@
+import{L as e,M as t,P as n,U as r,V as i,W as a,i as o,k as s,lt as c,m as l,nt as u,t as d,vt as f,y as p,z as m}from"./vue.runtime.esm-bundler-oxK4LWpX.js";import{c as h,d as g,n as _,s as v,u as y}from"./use-theme-DhsjZbrd.js";import{t as b}from"./use-rtl-BBZmRy3c.js";import{i as x,r as S,t as C}from"./css-DE6X-JUA.js";import{n as w,t as T}from"./delegate-CJ0pWS92.js";import{t as E}from"./VResizeObserver-BFUuUV5l.js";import{t as D}from"./use-config-DExXFrz7.js";import{t as ee}from"./use-css-vars-class-BbDgGg-c.js";import{t as O}from"./fade-in.cssr-CHbBITU5.js";import{t as te}from"./light-DA38hYdJ.js";function k(e){return e.composedPath()[0]||null}var A=(typeof window>`u`?!1:/iPad|iPhone|iPod/.test(navigator.platform)||navigator.platform===`MacIntel`&&navigator.maxTouchPoints>1)&&!window.MSStream;function ne(){return A}n();function re(e){let t={isDeactivated:!1},n=!1;return m(()=>{if(t.isDeactivated=!1,!n){n=!0;return}e()}),r(()=>{t.isDeactivated=!0,n||=!0}),t}function j(e){let{left:t,right:n,top:r,bottom:i}=S(e);return`${r} ${t} ${i} ${n}`}n();var M=s({render(){var e;return(e=this.$slots).default?.call(e)}}),ie=h(`scrollbar`,`
+ overflow: hidden;
+ position: relative;
+ z-index: auto;
+ height: 100%;
+ width: 100%;
+`,[v(`>`,[h(`scrollbar-container`,`
+ width: 100%;
+ overflow: scroll;
+ height: 100%;
+ min-height: inherit;
+ max-height: inherit;
+ scrollbar-width: none;
+ `,[v(`&::-webkit-scrollbar, &::-webkit-scrollbar-track-piece, &::-webkit-scrollbar-thumb`,`
+ width: 0;
+ height: 0;
+ display: none;
+ `),v(`>`,[h(`scrollbar-content`,`
+ box-sizing: border-box;
+ min-width: 100%;
+ `)])])]),v(`>, +`,[h(`scrollbar-rail`,`
+ position: absolute;
+ pointer-events: none;
+ user-select: none;
+ background: var(--n-scrollbar-rail-color);
+ -webkit-user-select: none;
+ `,[g(`horizontal`,`
+ height: var(--n-scrollbar-height);
+ `,[v(`>`,[y(`scrollbar`,`
+ height: var(--n-scrollbar-height);
+ border-radius: var(--n-scrollbar-border-radius);
+ right: 0;
+ `)])]),g(`horizontal--top`,`
+ top: var(--n-scrollbar-rail-top-horizontal-top); 
+ right: var(--n-scrollbar-rail-right-horizontal-top); 
+ bottom: var(--n-scrollbar-rail-bottom-horizontal-top); 
+ left: var(--n-scrollbar-rail-left-horizontal-top); 
+ `),g(`horizontal--bottom`,`
+ top: var(--n-scrollbar-rail-top-horizontal-bottom); 
+ right: var(--n-scrollbar-rail-right-horizontal-bottom); 
+ bottom: var(--n-scrollbar-rail-bottom-horizontal-bottom); 
+ left: var(--n-scrollbar-rail-left-horizontal-bottom); 
+ `),g(`vertical`,`
+ width: var(--n-scrollbar-width);
+ `,[v(`>`,[y(`scrollbar`,`
+ width: var(--n-scrollbar-width);
+ border-radius: var(--n-scrollbar-border-radius);
+ bottom: 0;
+ `)])]),g(`vertical--left`,`
+ top: var(--n-scrollbar-rail-top-vertical-left); 
+ right: var(--n-scrollbar-rail-right-vertical-left); 
+ bottom: var(--n-scrollbar-rail-bottom-vertical-left); 
+ left: var(--n-scrollbar-rail-left-vertical-left); 
+ `),g(`vertical--right`,`
+ top: var(--n-scrollbar-rail-top-vertical-right); 
+ right: var(--n-scrollbar-rail-right-vertical-right); 
+ bottom: var(--n-scrollbar-rail-bottom-vertical-right); 
+ left: var(--n-scrollbar-rail-left-vertical-right); 
+ `),g(`disabled`,[v(`>`,[y(`scrollbar`,`pointer-events: none;`)])]),v(`>`,[y(`scrollbar`,`
+ z-index: 1;
+ position: absolute;
+ cursor: pointer;
+ pointer-events: all;
+ background-color: var(--n-scrollbar-color);
+ transition: background-color .2s var(--n-scrollbar-bezier);
+ `,[O(),v(`&:hover`,`background-color: var(--n-scrollbar-color-hover);`)])])])])]);n(),c(),o();var N=s({name:`Scrollbar`,props:Object.assign(Object.assign({},_.props),{duration:{type:Number,default:0},scrollable:{type:Boolean,default:!0},xScrollable:Boolean,trigger:{type:String,default:`hover`},useUnifiedContainer:Boolean,triggerDisplayManually:Boolean,container:Function,content:Function,containerClass:String,containerStyle:[String,Object],contentClass:[String,Array],contentStyle:[String,Object],horizontalRailStyle:[String,Object],verticalRailStyle:[String,Object],onScroll:Function,onWheel:Function,onResize:Function,internalOnUpdateScrollLeft:Function,internalHoistYRail:Boolean,internalExposeWidthCssVar:Boolean,yPlacement:{type:String,default:`right`},xPlacement:{type:String,default:`bottom`}}),inheritAttrs:!1,setup(e){let{mergedClsPrefixRef:t,inlineThemeDisabled:n,mergedRtlRef:r}=D(e),o=b(`Scrollbar`,r,t),s=f(null),c=f(null),l=f(null),d=f(null),m=f(null),h=f(null),g=f(null),v=f(null),y=f(null),x=f(null),E=f(null),O=f(0),A=f(0),M=f(!1),N=f(!1),P=!1,F=!1,I,L,ae=0,oe=0,R=0,z=0,se=ne(),B=_(`Scrollbar`,`-scrollbar`,ie,te,e,t),V=p(()=>{let{value:e}=v,{value:t}=h,{value:n}=x;return e===null||t===null||n===null?0:Math.min(e,n*e/t+C(B.value.self.width)*1.5)}),ce=p(()=>`${V.value}px`),H=p(()=>{let{value:e}=y,{value:t}=g,{value:n}=E;return e===null||t===null||n===null?0:n*e/t+C(B.value.self.height)*1.5}),le=p(()=>`${H.value}px`),ue=p(()=>{let{value:e}=v,{value:t}=O,{value:n}=h,{value:r}=x;if(e===null||n===null||r===null)return 0;{let i=n-e;return i?t/i*(r-V.value):0}}),de=p(()=>`${ue.value}px`),fe=p(()=>{let{value:e}=y,{value:t}=A,{value:n}=g,{value:r}=E;if(e===null||n===null||r===null)return 0;{let i=n-e;return i?t/i*(r-H.value):0}}),pe=p(()=>`${fe.value}px`),U=p(()=>{let{value:e}=v,{value:t}=h;return e!==null&&t!==null&&t>e}),W=p(()=>{let{value:e}=y,{value:t}=g;return e!==null&&t!==null&&t>e}),me=p(()=>{let{trigger:t}=e;return t===`none`||M.value}),he=p(()=>{let{trigger:t}=e;return t===`none`||N.value}),G=p(()=>{let{container:t}=e;return t?t():c.value}),ge=p(()=>{let{content:t}=e;return t?t():l.value}),K=(t,n)=>{if(!e.scrollable)return;if(typeof t==`number`){J(t,n??0,0,!1,`auto`);return}let{left:r,top:i,index:a,elSize:o,position:s,behavior:c,el:l,debounce:u=!0}=t;(r!==void 0||i!==void 0)&&J(r??0,i??0,0,!1,c),l===void 0?a!==void 0&&o!==void 0?J(0,a*o,o,u,c):s===`bottom`?J(0,2**53-1,0,!1,c):s===`top`&&J(0,0,0,!1,c):J(0,l.offsetTop,l.offsetHeight,u,c)},q=re(()=>{e.container||K({top:O.value,left:A.value})}),_e=()=>{q.isDeactivated||Z()},ve=t=>{if(q.isDeactivated)return;let{onResize:n}=e;n&&n(t),Z()},ye=(t,n)=>{if(!e.scrollable)return;let{value:r}=G;r&&(typeof t==`object`?r.scrollBy(t):r.scrollBy(t,n||0))};function J(e,t,n,r,i){let{value:a}=G;if(a){if(r){let{scrollTop:r,offsetHeight:o}=a;if(t>r){t+n<=r+o||a.scrollTo({left:e,top:t+n-o,behavior:i});return}}a.scrollTo({left:e,top:t,behavior:i})}}function be(){we(),Te(),Z()}function xe(){Y()}function Y(){Se(),Ce()}function Se(){L!==void 0&&window.clearTimeout(L),L=window.setTimeout(()=>{N.value=!1},e.duration)}function Ce(){I!==void 0&&window.clearTimeout(I),I=window.setTimeout(()=>{M.value=!1},e.duration)}function we(){I!==void 0&&window.clearTimeout(I),M.value=!0}function Te(){L!==void 0&&window.clearTimeout(L),N.value=!0}function Ee(t){let{onScroll:n}=e;n&&n(t),X()}function X(){let{value:e}=G;e&&(O.value=e.scrollTop,A.value=e.scrollLeft*(o?.value?-1:1))}function De(){let{value:e}=ge;e&&(h.value=e.offsetHeight,g.value=e.offsetWidth);let{value:t}=G;t&&(v.value=t.offsetHeight,y.value=t.offsetWidth);let{value:n}=m,{value:r}=d;n&&(E.value=n.offsetWidth),r&&(x.value=r.offsetHeight)}function Oe(){let{value:e}=G;e&&(O.value=e.scrollTop,A.value=e.scrollLeft*(o?.value?-1:1),v.value=e.offsetHeight,y.value=e.offsetWidth,h.value=e.scrollHeight,g.value=e.scrollWidth);let{value:t}=m,{value:n}=d;t&&(E.value=t.offsetWidth),n&&(x.value=n.offsetHeight)}function Z(){e.scrollable&&(e.useUnifiedContainer?Oe():(De(),X()))}function ke(e){return!s.value?.contains(k(e))}function Ae(e){e.preventDefault(),e.stopPropagation(),F=!0,w(`mousemove`,window,je,!0),w(`mouseup`,window,Me,!0),oe=A.value,R=o?.value?window.innerWidth-e.clientX:e.clientX}function je(t){if(!F)return;I!==void 0&&window.clearTimeout(I),L!==void 0&&window.clearTimeout(L);let{value:n}=y,{value:r}=g,{value:i}=H;if(n===null||r===null)return;let a=(o?.value?window.innerWidth-t.clientX-R:t.clientX-R)*(r-n)/(n-i),s=r-n,c=oe+a;c=Math.min(s,c),c=Math.max(c,0);let{value:l}=G;if(l){l.scrollLeft=c*(o?.value?-1:1);let{internalOnUpdateScrollLeft:t}=e;t&&t(c)}}function Me(e){e.preventDefault(),e.stopPropagation(),T(`mousemove`,window,je,!0),T(`mouseup`,window,Me,!0),F=!1,Z(),ke(e)&&Y()}function Ne(e){e.preventDefault(),e.stopPropagation(),P=!0,w(`mousemove`,window,Q,!0),w(`mouseup`,window,$,!0),ae=O.value,z=e.clientY}function Q(e){if(!P)return;I!==void 0&&window.clearTimeout(I),L!==void 0&&window.clearTimeout(L);let{value:t}=v,{value:n}=h,{value:r}=V;if(t===null||n===null)return;let i=(e.clientY-z)*(n-t)/(t-r),a=n-t,o=ae+i;o=Math.min(a,o),o=Math.max(o,0);let{value:s}=G;s&&(s.scrollTop=o)}function $(e){e.preventDefault(),e.stopPropagation(),T(`mousemove`,window,Q,!0),T(`mouseup`,window,$,!0),P=!1,Z(),ke(e)&&Y()}u(()=>{let{value:e}=W,{value:n}=U,{value:r}=t,{value:i}=m,{value:a}=d;i&&(e?i.classList.remove(`${r}-scrollbar-rail--disabled`):i.classList.add(`${r}-scrollbar-rail--disabled`)),a&&(n?a.classList.remove(`${r}-scrollbar-rail--disabled`):a.classList.add(`${r}-scrollbar-rail--disabled`))}),a(()=>{e.container||Z()}),i(()=>{I!==void 0&&window.clearTimeout(I),L!==void 0&&window.clearTimeout(L),T(`mousemove`,window,Q,!0),T(`mouseup`,window,$,!0)});let Pe=p(()=>{let{common:{cubicBezierEaseInOut:e},self:{color:t,colorHover:n,height:r,width:i,borderRadius:a,railInsetHorizontalTop:s,railInsetHorizontalBottom:c,railInsetVerticalRight:l,railInsetVerticalLeft:u,railColor:d}}=B.value,{top:f,right:p,bottom:m,left:h}=S(s),{top:g,right:_,bottom:v,left:y}=S(c),{top:b,right:x,bottom:C,left:w}=S(o?.value?j(l):l),{top:T,right:E,bottom:D,left:ee}=S(o?.value?j(u):u);return{"--n-scrollbar-bezier":e,"--n-scrollbar-color":t,"--n-scrollbar-color-hover":n,"--n-scrollbar-border-radius":a,"--n-scrollbar-width":i,"--n-scrollbar-height":r,"--n-scrollbar-rail-top-horizontal-top":f,"--n-scrollbar-rail-right-horizontal-top":p,"--n-scrollbar-rail-bottom-horizontal-top":m,"--n-scrollbar-rail-left-horizontal-top":h,"--n-scrollbar-rail-top-horizontal-bottom":g,"--n-scrollbar-rail-right-horizontal-bottom":_,"--n-scrollbar-rail-bottom-horizontal-bottom":v,"--n-scrollbar-rail-left-horizontal-bottom":y,"--n-scrollbar-rail-top-vertical-right":b,"--n-scrollbar-rail-right-vertical-right":x,"--n-scrollbar-rail-bottom-vertical-right":C,"--n-scrollbar-rail-left-vertical-right":w,"--n-scrollbar-rail-top-vertical-left":T,"--n-scrollbar-rail-right-vertical-left":E,"--n-scrollbar-rail-bottom-vertical-left":D,"--n-scrollbar-rail-left-vertical-left":ee,"--n-scrollbar-rail-color":d}}),Fe=n?ee(`scrollbar`,void 0,Pe,e):void 0;return Object.assign(Object.assign({},{scrollTo:K,scrollBy:ye,sync:Z,syncUnifiedContainer:Oe,handleMouseEnterWrapper:be,handleMouseLeaveWrapper:xe}),{mergedClsPrefix:t,rtlEnabled:o,containerScrollTop:O,wrapperRef:s,containerRef:c,contentRef:l,yRailRef:d,xRailRef:m,needYBar:U,needXBar:W,yBarSizePx:ce,xBarSizePx:le,yBarTopPx:de,xBarLeftPx:pe,isShowXBar:me,isShowYBar:he,isIos:se,handleScroll:Ee,handleContentResize:_e,handleContainerResize:ve,handleYScrollMouseDown:Ne,handleXScrollMouseDown:Ae,containerWidth:y,cssVars:n?void 0:Pe,themeClass:Fe?.themeClass,onRender:Fe?.onRender})},render(){let{$slots:n,mergedClsPrefix:r,triggerDisplayManually:i,rtlEnabled:a,internalHoistYRail:o,yPlacement:s,xPlacement:c,xScrollable:u}=this;if(!this.scrollable)return n.default?.call(n);let f=this.trigger===`none`,p=(e,n)=>t(`div`,{ref:`yRailRef`,class:[`${r}-scrollbar-rail`,`${r}-scrollbar-rail--vertical`,`${r}-scrollbar-rail--vertical--${s}`,e],"data-scrollbar-rail":!0,style:[n||``,this.verticalRailStyle],"aria-hidden":!0},t(f?M:d,f?null:{name:`fade-in-transition`},{default:()=>this.needYBar&&this.isShowYBar&&!this.isIos?t(`div`,{class:`${r}-scrollbar-rail__scrollbar`,style:{height:this.yBarSizePx,top:this.yBarTopPx},onMousedown:this.handleYScrollMouseDown}):null})),m=()=>{var s;return(s=this.onRender)==null||s.call(this),t(`div`,e(this.$attrs,{role:`none`,ref:`wrapperRef`,class:[`${r}-scrollbar`,this.themeClass,a&&`${r}-scrollbar--rtl`],style:this.cssVars,onMouseenter:i?void 0:this.handleMouseEnterWrapper,onMouseleave:i?void 0:this.handleMouseLeaveWrapper}),[this.container?n.default?.call(n):t(`div`,{role:`none`,ref:`containerRef`,class:[`${r}-scrollbar-container`,this.containerClass],style:[this.containerStyle,this.internalExposeWidthCssVar?{"--n-scrollbar-current-width":x(this.containerWidth)}:void 0],onScroll:this.handleScroll,onWheel:this.onWheel},t(E,{onResize:this.handleContentResize},{default:()=>t(`div`,{ref:`contentRef`,role:`none`,style:[{width:this.xScrollable?`fit-content`:null},this.contentStyle],class:[`${r}-scrollbar-content`,this.contentClass]},n)})),o?null:p(void 0,void 0),u&&t(`div`,{ref:`xRailRef`,class:[`${r}-scrollbar-rail`,`${r}-scrollbar-rail--horizontal`,`${r}-scrollbar-rail--horizontal--${c}`],style:this.horizontalRailStyle,"data-scrollbar-rail":!0,"aria-hidden":!0},t(f?M:d,f?null:{name:`fade-in-transition`},{default:()=>this.needXBar&&this.isShowXBar&&!this.isIos?t(`div`,{class:`${r}-scrollbar-rail__scrollbar`,style:{width:this.xBarSizePx,right:a?this.xBarLeftPx:void 0,left:a?void 0:this.xBarLeftPx},onMousedown:this.handleXScrollMouseDown}):null}))])},h=this.container?m():t(E,{onResize:this.handleContainerResize},{default:m});return o?t(l,null,h,p(this.themeClass,this.cssVars)):h}}),P=N;export{k as a,re as i,P as n,M as r,N as t};

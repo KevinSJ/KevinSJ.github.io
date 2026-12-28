@@ -1,0 +1,1 @@
+import{P as e,y as t}from"./vue.runtime.esm-bundler-oxK4LWpX.js";import{t as n}from"./style.store-C8NwsGF6.js";e();function r(e){return{themes:e,useTheme(){let r=n();return t(()=>e[r.isDarkTheme?`dark`:`light`])}}}export{r as t};

@@ -1,0 +1,6 @@
+import{o as e}from"./rolldown-runtime-DAXXjFlN.js";import{Dt as t,K as n,P as r,k as i,lt as a,x as o}from"./vue.runtime.esm-bundler-oxK4LWpX.js";import{t as s}from"./dist-CcFCmzk9.js";import{n as c}from"./vue-i18n.runtime-DYrrSVxH.js";import{t as l}from"./defaults-CYWGbL02.js";import{t as u}from"./FormatTransformer-zHBYZ8O7.js";import{n as d}from"./dist-DUll1gT2.js";r(),a();var f=e(s(),1),p=`{
+  users: [
+    { id: 1, name: 'Alice', role: 'admin' },
+    { id: 2, name: 'Bob', role: 'user' }
+  ]
+}`,m=i({__name:`json-to-toon`,setup(e){let{t:r}=c();function i(e){return l(()=>e===``?``:d(JSON.parseBigNum(e)),``)}let a=[{validator:e=>e===``||f.default.parse(e),message:r(`tools.json-to-toon.texts.message-provided-json-is-not-valid`)}];return(e,s)=>{let c=u;return n(),o(c,{"input-label":t(r)(`tools.json-to-toon.texts.input-label-your-raw-json`),"input-default":p,"input-placeholder":t(r)(`tools.json-to-toon.texts.input-placeholder-paste-your-raw-json-here`),"output-label":t(r)(`tools.json-to-toon.texts.output-label-toon-version-of-your-json`),"input-validation-rules":a,transformer:i,"download-file-name":`output.toon`},null,8,[`input-label`,`input-placeholder`,`output-label`])}}});export{m as default};

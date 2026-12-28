@@ -1,0 +1,1 @@
+import{M as e,P as t,k as n}from"./vue.runtime.esm-bundler-oxK4LWpX.js";t();var r=n({props:{onFocus:Function,onBlur:Function},setup(t){return()=>e(`div`,{style:`width: 0; height: 0`,tabindex:0,onFocus:t.onFocus,onBlur:t.onBlur})}});export{r as t};

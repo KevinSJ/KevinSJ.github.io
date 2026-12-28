@@ -1,0 +1,5 @@
+import{o as e}from"./rolldown-runtime-DAXXjFlN.js";import{Dt as t,K as n,P as r,k as i,lt as a,x as o}from"./vue.runtime.esm-bundler-oxK4LWpX.js";import{t as s}from"./dist-CcFCmzk9.js";import{n as c}from"./vue-i18n.runtime-DYrrSVxH.js";import{t as l}from"./defaults-CYWGbL02.js";import{t as u}from"./FormatTransformer-zHBYZ8O7.js";r(),a();var d=e(s(),1),f=`{
+	"hello": [
+		"world"
+	]
+}`,p=i({__name:`json-minify`,setup(e){let{t:r}=c(),i=e=>l(()=>JSON.stringify(JSON.parseBigNum(e),null,0),``),a=[{validator:e=>e===``||d.default.parse(e),message:r(`tools.json-minify.texts.message-provided-json-is-not-valid`)}];return(e,s)=>{let c=u;return n(),o(c,{"input-label":t(r)(`tools.json-minify.texts.input-label-your-raw-json`),"input-default":f,"input-placeholder":t(r)(`tools.json-minify.texts.input-placeholder-paste-your-raw-json-here`),"output-label":t(r)(`tools.json-minify.texts.output-label-minified-version-of-your-json`),"output-language":`json`,"input-validation-rules":a,transformer:i,"download-file-name":`output.json`},null,8,[`input-label`,`input-placeholder`,`output-label`])}}});export{p as default};

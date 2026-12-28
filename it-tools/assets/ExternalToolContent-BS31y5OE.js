@@ -1,0 +1,1 @@
+import{C as e,Dt as t,K as n,P as r,k as i,lt as a}from"./vue.runtime.esm-bundler-oxK4LWpX.js";import{a as o}from"./vue-router-CdTcx0x3.js";r(),a();var s=[`innerHTML`],c=i({__name:`ExternalToolContent`,setup(r){let i=o();return(r,a)=>(n(),e(`div`,{key:t(i).path,class:`external-tool`,innerHTML:t(i).meta.externalHTMLContent},null,8,s))}});export{c as default};

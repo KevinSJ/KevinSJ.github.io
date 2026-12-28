@@ -1,0 +1,1 @@
+import{F as e,P as t,y as n}from"./vue.runtime.esm-bundler-oxK4LWpX.js";import{t as r}from"./light-CLwlD-S_.js";import{t as i}from"./context-DG69g5IX.js";t();function a(){let t=e(i,null);return n(()=>{if(t===null)return r;let{mergedThemeRef:{value:e},mergedThemeOverridesRef:{value:n}}=t,i=e?.common||r;return n?.common?Object.assign({},i,n.common):i})}export{a as t};

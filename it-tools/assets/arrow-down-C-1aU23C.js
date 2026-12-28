@@ -1,0 +1,1 @@
+import{C as e,K as t,P as n,b as r,lt as i,mt as a}from"./vue.runtime.esm-bundler-oxK4LWpX.js";i(),n();var o={viewBox:`0 0 24 24`,width:`1.2em`,height:`1.2em`};function s(n,i){return t(),e(`svg`,o,[...i[0]||=[r(`path`,{fill:`currentColor`,d:`M11 4h2v12l5.5-5.5l1.42 1.42L12 19.84l-7.92-7.92L5.5 10.5L11 16z`},null,-1)]])}var c=a({name:`mdi-arrow-down`,render:s});export{c as t};

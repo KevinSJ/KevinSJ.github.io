@@ -1,0 +1,1 @@
+import{M as e,P as t,k as n,lt as r,xt as i,y as a}from"./vue.runtime.esm-bundler-oxK4LWpX.js";import{t as o}from"./markdown-it-Bozi3-mA.js";t(),r();var s=n(t=>{let n=i(new o(t.options??{}));for(let e of t.plugins??[])n.value.use(e);let r=a(()=>n.value.render(t.source));return()=>e(`div`,{innerHTML:r.value})},{props:[`source`,`options`,`plugins`]});export{s as default};
